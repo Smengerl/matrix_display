@@ -1,1 +1,1 @@
-Multi-purpose low-cost matrix display for various purposes in smart home
+A $10 LED matrix display for your smart home: clock, solar panel, status. 3D-printed, ESP32.

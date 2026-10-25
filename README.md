@@ -1,12 +1,12 @@
-# Multi-purpose low-cost matrix display
+# 32×8 LED Matrix Display
 
 [![3D Printing](https://img.shields.io/badge/3D_printing-STL-green)](#)
 [![ESPhome](https://img.shields.io/badge/homeassistant-ESPhome-green)](#)
 [![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](http://creativecommons.org/licenses/by-sa/4.0/)
 
-This project showcases a 32x8 pixel LED matrix display powered by an ESP32, designed for versatile applications such as clocks or smart home displays. Built on a budget of just $10, it uses 3D-printed parts and standard electronic components. Full source code and resources are provided to help you build it from scratch.
+![32x8 LED matrix displays in different colours](./print/photos/variations.jpg)
 
-As an alternative to the code in this repository, ready-made firmware for this kind of display can be obtained from the [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) project on GitHub.
+This project showcases a 32x8 pixel LED matrix display powered by an ESP32, designed for versatile applications such as clocks or smart home displays. Built on a budget of just $10, it uses 3D-printed parts and standard electronic components. Full source code and resources are provided to help you build it from scratch.
 
 ## Table of Contents
 - [Mechanics](#mechanics)
@@ -21,22 +21,13 @@ As an alternative to the code in this repository, ready-made firmware for this k
 Example use cases:
 | Clock with NTP sync | Solar production panel for home assistant |
 | ------------------- | ------------------------------------------------- |
-|<img src="./print/photos/example_usage_clock.jpg" alt="example_usage" width=300/>|<img src="./print/photos/example_usage_home_assistant.jpg" alt="example_usage" width=300/>|
+|<img src="./print/photos/example_usage_clock.jpg" alt="example_usage" width=450/>|<img src="./print/photos/example_usage_home_assistant.jpg" alt="example_usage" width=450/>|
 | A standalone clock with an LED matrix display that automatically syncs time via NTP.<br><br>- Displays the current time in HH:MM format<br>- Customizable animations and dimming<br>- Automatic time synchronization using NTP | A multi-purpose Home Assistant display for various use cases, such as showing solar production and HEMS state.<br><br>- Home Assistant integration via ESPHome<br>- Displays arbitrary text<br>- Configurable parameters like fonts<br>- Integration with Home Assistant automation |
 | [Go to Example](#clock-with-ntp-sync) | [Go to Example](#solar-production-control-panel-for-home-assistant) |
 
 
-By experimenting with different filament colors, LED panels, and optional acrylic plates, you can create a variety of styles:
-![variations](./print/photos/variations.jpg)
+By experimenting with different filament colors, LED panels, and optional acrylic plates (see the photo above), you can create a variety of styles.
 
-
-# Index
-- [Mechanics](#Mechanics)
-- [Electronics](#Electronics)
-- [Usage: Clock with NTP sync](#clock-with-ntp-sync)
-- [Usage: Generic home assistant display](#generic-home-assistant-display)
-- [Usage: Solar production control panel for home assistant](#solar-production-control-panel-for-home-assistant)
-- [Acknowledgements](#Acknowledgements)
 
 ## Mechanics
 
@@ -141,8 +132,9 @@ This example integrates the display with Home Assistant using ESPHome.
 
 #### Prerequisites
 
-- home assistant
-- ESP home
+- Home Assistant
+- ESPHome
+- [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) – ready-made firmware for this kind of display, if you prefer it over the code in this repository
 - [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) – firmware for ESP-based LED matrix clocks
 
 #### Installation
