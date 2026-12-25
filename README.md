@@ -44,14 +44,28 @@ The housing consists of a front and back piece, with an optional acrylic plate f
 
 | Filename                     | Thumbnail                                                                | Required | Notes |
 | ---------------------------- | -------------------------------------------------------------------------| -------- | ------|
-| `./stl/frontside.stl`      | <img src="./print/png/frontside.png" alt="frontside" width="300"/> | 1        | |
-| `./stl/backside.stl`       | <img src="./print/png/backside.png" alt="backside" width="300"/>   | 1        | |
+| `./print/stl/frontside.stl`      | <img src="./print/png/frontside.png" alt="frontside" width="300"/> | 1        | |
+| `./print/stl/backside.stl`       | <img src="./print/png/backside.png" alt="backside" width="300"/>   | 1        | |
 
 Printer settings:
 - Material: PETG
 - Recommended orientation: Print the front piece upside down (front facing the print bed) to avoid supports. For a cleaner look, print it reversed with ironing enabled, but note that this requires more support material.
 - Use "fuzzy skin" for a nice texture on the outside walls.
 - No rafts or brims are required.
+
+### Print time and material
+
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports.
+
+The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
+
+**Display**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `frontside.stl` | <img src="print/png/frontside.png" width="200"/> | 1 | as loaded | 1 h 08 min | 37 g |
+| `backside.stl` | <img src="print/png/backside.png" width="200"/> | 1 | as loaded | 1 h 13 min | 30 g |
+| **Total** | | | | **2 h 21 min** | **67 g** |
 
 ### Required parts
 
