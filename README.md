@@ -69,19 +69,33 @@ The STL files are already turned into print orientation: load them as they are (
 
 ### Required parts
 
-| Name              | Spec                           | Required | Notes |
-| ----------------- | ------------------------------ | -------- | ------|
-| countersunk screw | M3 5mm (e.g. DIN EN ISO 4762)  | 4        | To attach ESP to housing |
-| countersunk screw | M3 5mm (e.g. DIN EN ISO 4762)  | 4        | To attach display to the housing |
-| cylinder head screw | M3 10mm                      | 4        | To secure the front and back pieces |
-| semi-transparent acrylic board | max 2mm, 140-150mm * 33-35mm | 1        | Optional, for a cleaner look |
+| Name | Spec | Quantity | Notes |
+| ---- | ---- | -------- | ----- |
+| cylinder head screw | M3×5 mm (e.g. DIN EN ISO 4762) | 4 | ESP32 board into the back |
+| cylinder head screw | M3×10 mm (e.g. DIN EN ISO 4762) | 4 | LED matrix into the back |
+| cylinder head screw | M3×10 mm (e.g. DIN EN ISO 4762) | 4 | front and back together |
+| semi-transparent acrylic board | max 2 mm, 140-150 mm × 33-35 mm | 1 | optional, for a cleaner look |
+
+The screws cut their own thread into the plastic.
+
+**Check your boards before printing** (dimensions in the model):
+
+| Board | Size | Mounting holes (centre to centre) |
+| ----- | ---- | --------------------------------- |
+| ESP32 dev module | 53 × 29 mm | 47.5 × 23 mm, 3 mm |
+| 4 × 8×8 LED matrix (FC16) | 132 × 32 mm | 66.7 × 20 mm |
+
+ESP32 boards differ in size and hole spacing.
 
 ### Assembly
 
-- Attach all electronics to the back of the housing using screws.
-- Glue the acrylic plate to the front (optional).
-- Snap the front and back pieces together and secure them with screws.
-- Use hot glue if needed to ensure everything stays in place.
+Wire and flash the electronics first (see [Electronics](#electronics) and [Usage](#usage)) and test them on the table.
+
+1. Screw the ESP32 into the back with 4 × M3×5, USB port towards the opening.
+2. Screw the LED matrix into the back with 4 × M3×10.
+3. Optional: glue the acrylic plate into the front.
+4. Put front and back together and tighten them from the back with 4 × M3×10. Tighten gently, the threads are cut into plastic.
+5. Secure loose wires with a little hot glue.
 
 ![assembly](./print/assembly.gif)
 
@@ -102,6 +116,16 @@ Total cost: under 10 USD!
 ### Schematics
 
 ![schematics](./schematics/schematics.jpg)
+
+| ESP32 | LED matrix (input side) |
+| ----- | ----------------------- |
+| 5V | VCC |
+| GND | GND |
+| GPIO 23 | DIN |
+| GPIO 21 | CS |
+| GPIO 5 | CLK |
+
+The code in this repository and the ESPHome configuration use the same pins.
 
 
 
@@ -124,7 +148,8 @@ A simple standalone application that syncs time via NTP and displays it on the L
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/smengerl/Matrix_Clock.git
+   git clone https://github.com/Smengerl/matrix_display.git
+   ```
 2. Open the project in PlatformIO.
 3. Wait for PlatformIO to download the required libraries.
 4. Compile and upload the project to your ESP32.
@@ -149,7 +174,6 @@ This example integrates the display with Home Assistant using ESPHome.
 - Home Assistant
 - ESPHome
 - [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) – ready-made firmware for this kind of display, if you prefer it over the code in this repository
-- [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) – firmware for ESP-based LED matrix clocks
 
 #### Installation
 
@@ -350,7 +374,7 @@ This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 I
 
 ## Authors
 
-- Simon Gerlach <https://github.com/Smenger>
+- Simon Gerlach <https://github.com/Smengerl>
 
 ---
 
