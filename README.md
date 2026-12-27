@@ -63,9 +63,9 @@ The STL files are already turned into print orientation: load them as they are (
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `frontside.stl` | <img src="print/png/frontside.png" width="200"/> | 1 | as loaded | 1 h 08 min | 37 g |
-| `backside.stl` | <img src="print/png/backside.png" width="200"/> | 1 | as loaded | 1 h 13 min | 30 g |
-| **Total** | | | | **2 h 21 min** | **67 g** |
+| `frontside.stl` | <img src="print/png/frontside.png" width="200"/> | 1 | as loaded | 1 h 07 min | 37 g |
+| `backside.stl` | <img src="print/png/backside.png" width="200"/> | 1 | as loaded | 1 h 15 min | 30 g |
+| **Total** | | | | **2 h 22 min** | **67 g** |
 
 ### Required parts
 
@@ -87,6 +87,9 @@ The screws cut their own thread into the plastic.
 
 ESP32 boards differ in size and hole spacing.
 
+Use an ESP32 board **without soldered pin headers**: there are only 7.5 mm between the board and the LED matrix above it, but
+usual pin headers stick out about 8.5 mm. Solder the wires directly to the board.
+
 ### Assembly
 
 Wire and flash the electronics first (see [Electronics](#electronics) and [Usage](#usage)) and test them on the table.
@@ -106,7 +109,7 @@ Wire and flash the electronics first (see [Electronics](#electronics) and [Usage
 
 | Unit price | Quantity | Partname                   | Example   | Notes |
 | ---------- | -------- | -------------------------- | --------- | ----- |
-| 5 USD      | 1        | ESP32 Dev module           | <a href="https://de.aliexpress.com/item/1005006474308440.html">AliExpress</a> | USB-C Version |
+| 5 USD      | 1        | ESP32 Dev module           | <a href="https://de.aliexpress.com/item/1005006474308440.html">AliExpress</a> | USB-C version, without soldered pin headers (see [Required parts](#required-parts)) |
 | 3 USD      | 1        | 4 digit 8x8 LED matrix display (MAX7219 FC16) | <a href="https://de.aliexpress.com/item/1005006976020684.html">AliExpress</a> |  |
 
 Total cost: under 10 USD!
